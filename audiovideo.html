@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Audio and Video with Controls</title>
+</head>
+<body align = "center">
+
+    <h2>Audio Example</h2>
+    <audio id="audio" controls autoplay loop muted>
+        <source src="C:\Users\surya\FSD Lab\external\elements\audio.mp3" type="audio/mpeg">
+        Your browser does not support audio.
+    </audio>
+
+    <br><br>
+
+    <button onclick="forwardAudio()">Forward 10s</button>
+    <button onclick="backwardAudio()">Backward 10s</button>
+
+    <br><br><br>
+
+    <h2>Video Example</h2>
+    <video id="video" width="400" height="300" controls autoplay loop muted>
+        <source src="C:\Users\surya\FSD Lab\external\elements\video.mp4" type="video/mp4">
+        Your browser does not support video.
+    </video>
+
+    <br><br>
+
+    <button onclick="forwardVideo()">Forward 10s</button>
+    <button onclick="backwardVideo()">Backward 10s</button>
+
+    <script>
+        function forwardAudio() {
+            document.getElementById("audio").currentTime += 10;
+        }
+
+        function backwardAudio() {
+            document.getElementById("audio").currentTime -= 10;
+        }
+
+        function forwardVideo() {
+            document.getElementById("video").currentTime += 10;
+        }
+
+        function backwardVideo() {
+            document.getElementById("video").currentTime -= 10;
+        }
+    </script>
+
+</body>
+</html>

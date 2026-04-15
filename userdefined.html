@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Object with Constructor</title>
+</head>
+<body>
+
+    <h2>JavaScript Object using Class</h2>
+
+    <p id="output"></p>
+
+    <script>
+        class Student {
+            constructor(name, age, course) {
+                this.name = name;
+                this.age = age;
+                this.course = course;
+            }
+
+            display() {
+                return "Name: " + this.name +
+                       "<br>Age: " + this.age +
+                       "<br>Course: " + this.course;
+            }
+
+            get studentName() {
+                return this.name;
+            }
+
+            set studentName(value) {
+                this.name = value;
+            }
+        }
+
+        let s1 = new Student("Surya", 20, "FSD");
+
+        let output = "<b>Before using setter:</b><br>";
+        output += s1.display();
+        output += "<br>Getter Value: " + s1.studentName;
+
+        // Using setter
+        s1.studentName = "Kumar";
+
+        output += "<br><br><b>After using setter:</b><br>";
+        output += s1.display();
+        output += "<br>Getter Value: " + s1.studentName;
+
+        document.getElementById("output").innerHTML = output;
+    </script>
+
+</body>
+</html>
